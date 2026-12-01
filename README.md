@@ -3,7 +3,7 @@
 <!-- progress-chart:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="progress/progress-dark.svg">
-  <img alt="GTNH Daily 汉化进度（最近 90 天）" src="progress/progress.svg" title="GTNH Daily 汉化进度 · 近3天 11-28 97.66% → 11-29 97.66% → 11-30 97.56% · 最新 84,958/87,082 词条">
+  <img alt="GTNH Daily 汉化进度（最近 90 天）" src="progress/progress.svg" title="GTNH Daily 汉化进度 · 近3天 11-29 97.66% → 11-30 97.56% → 12-01 97.45% · 最新 84,956/87,179 词条">
 </picture>
 <!-- progress-chart:end -->
 
