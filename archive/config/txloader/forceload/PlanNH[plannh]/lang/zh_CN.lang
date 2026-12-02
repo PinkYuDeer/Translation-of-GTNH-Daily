@@ -1,2 +1,7 @@
 plannh.summary.mode.cycles.short=C
 plannh.summary.mode.throughput.short=T
+nei.options.plannh.debug=Debug
+nei.options.plannh.debug.route_dump=Log Arrow Routing
+nei.options.plannh.debug.route_dump.true=On
+nei.options.plannh.debug.route_dump.false=Off
+nei.options.plannh.debug.route_dump.tip=Log routing inputs for replay.

@@ -29,3 +29,5 @@ gg.infodata.turbine.flow.tight=最佳蒸汽流量：§e%s§r L/t §e（紧）
 gg.infodata.turbine.fuel=剩余燃料：§6%s§rL
 gg.infodata.turbine.dmg=涡轮耐久：§c%s§r%%
 gg.infodata.turbine.pollution=涡轮耐久：§c%s§r%%
+gg.chat.antimatter_generator.wireless_mode.enable=无线网络模式已启用。
+gg.chat.antimatter_generator.wireless_mode.disable=无线网络模式已禁用。
