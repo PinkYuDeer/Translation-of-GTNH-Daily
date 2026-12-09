@@ -1,2 +1,10 @@
 dashboard.customize.reset_flips=Reset fill directions
 dashboard.customize.state.health_flash_empty=Flash (Empty)
+dashboard.element.botania.mana_bar=Mana Bar
+dashboard.element.botania.mana_bar.own_settings=Botania config > manaBar.height
+dashboard.element.botania.flight_bar=Flügel Tiara Flight Bar
+dashboard.element.botania.flight_bar.own_settings=Botania config > flightBar.height
+dashboard.element.botania.boss_bar=Botania Boss Bar
+dashboard.element.botania.wand_mode=Wand Mode
+dashboard.element.botania.corporea_hint=Corporea Index Hint
+dashboard.element.botania.crosshair_info=Botania Crosshair Info
