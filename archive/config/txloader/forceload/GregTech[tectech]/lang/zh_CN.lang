@@ -337,3 +337,5 @@ EOH.Recipe.Helium.In=Helium: %s\n旧译：\n氦气：xx L
 tt.nei.fog_exotic.weight=权重：%s
 tt.nei.fog_exotic.chance=选中概率：%s%%
 tt.nei.fog_exotic.random_amount=Random amount: %s-%s\n旧译：\n随机用量：xx-xx L
+gt.blockmachines.hatch.certain.tier.05.name=未定元解析器
+gt.blockmachines.hatch.certain.desc.2=已弃用！请使用未定元解析器 X
