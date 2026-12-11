@@ -931,3 +931,5 @@ gt.item.cover.advanced_redstone_transmitter_internal.name=进阶红石信号发�
 gt.item.cover.advanced_redstone_transmitter_internal.tooltip=无线传输红石信号\n仅能与高级无线覆盖板连接\n§c已弃用！它将在下一次重大更新中被移除。
 gt.item.cover.advanced_redstone_receiver_internal.name=进阶红石信号接收器（内）
 gt.item.cover.advanced_redstone_receiver_internal.tooltip=无线传输红石信号\n仅能与高级无线覆盖板连接\n§c已弃用！它将在下一次重大更新中被移除。
+GT5U.chat.cape.available=Available capes: %s
+GT5U.chat.cape.not_owned=You do not own "%s"!
