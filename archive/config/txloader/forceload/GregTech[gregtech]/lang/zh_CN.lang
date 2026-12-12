@@ -933,3 +933,5 @@ gt.item.cover.advanced_redstone_receiver_internal.name=进阶红石信号接收�
 gt.item.cover.advanced_redstone_receiver_internal.tooltip=无线传输红石信号\n仅能与高级无线覆盖板连接\n§c已弃用！它将在下一次重大更新中被移除。
 GT5U.chat.cape.available=Available capes: %s
 GT5U.chat.cape.not_owned=You do not own "%s"!
+achievement.casing.cyclotron.coil=进展缓慢
+achievement.casing.cyclotron.coil.desc=想想你为什么要这样做…
