@@ -83,3 +83,5 @@ BW.gui.text.lesu.eu_out=EU/t 输出：%s
 BW.gui.text.lesu.amp_io=A/t 输入/输出: %s
 gt.blockmachines.lesu.name=LESU
 tooltip.tile.lesu.deprecated=已弃用 - 将在下次大更新中移除
+tooltip.tile.waterpump.0.name=在有燃料时产出
+tooltip.tile.waterpump.1.name=L/s水. 每秒产生%d点污染

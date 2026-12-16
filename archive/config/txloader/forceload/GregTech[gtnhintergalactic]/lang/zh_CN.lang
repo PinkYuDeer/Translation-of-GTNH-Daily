@@ -39,3 +39,4 @@ ig.nei.elevatorpump.amount=总量
 ig.nei.elevatorpump.eut=EU/t
 ig.nei.siphon.planet=行星
 ig.nei.siphon.depth=深度
+gt.blockmachines.multimachine.ig.dyson.desc5=需要 §a%s L/h §7的 %s。

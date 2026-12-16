@@ -66,3 +66,6 @@ gt.plusplus.metatool.01.7934.tooltip=§c已弃用，将在下次大更新中移�
 MU-metaitem.01.transmission_component.name=传动部件（%s）
 gtplusplus.blockcasings.2.9.name=回旋加速器线圈
 gtplusplus.blockcasings.2.10.name=回旋加速器外围机械方块
+gtpp.tooltip.tool.optimal_steam_flow=最佳蒸汽流量：§d%f§7 L/s
+gtpp.tiered_tank.infodata.amount=%s L
+gtpp.tiered_tank.infodata.capacity=%s L
