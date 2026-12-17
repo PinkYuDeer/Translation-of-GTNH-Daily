@@ -953,3 +953,4 @@ gt.item.credit.industrial.osmium.name=工业锇币
 gt.item.credit.industrial.osmium.tooltip=4096点
 GT5U.chat.cape.hover_worn=Click to remove
 GT5U.infodata.turbine.flow=最优流量：%s L/%s (%s)
+GT5U.scanner.chunk_info_3=%s: %s\n旧译：\nxx：xxL

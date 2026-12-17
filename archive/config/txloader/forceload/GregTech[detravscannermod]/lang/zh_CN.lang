@@ -1,2 +1,3 @@
 gui.detrav.scanner.gibbl=gibbl
 detrav.scanner.fail=%badluck区块勘探失败，祝你下次好运！
+gui.detrav.scanner.tooltip.fluid_amount=Fluid Amount: %s\n旧译：\n流体储量：xx L
