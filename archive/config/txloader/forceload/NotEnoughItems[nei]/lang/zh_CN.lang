@@ -31,3 +31,4 @@ nei.options.tools.catalyst_load_from_config.false=JAR
 nei.options.inventory.optimize_gui_overlap_computation=优化GUI重叠时的计算方式
 nei.options.inventory.optimize_gui_overlap_computation.true=是
 nei.options.inventory.optimize_gui_overlap_computation.false=否
+nei.options.keys.itemzoom.toggle=切换物品缩放（Shift +)
