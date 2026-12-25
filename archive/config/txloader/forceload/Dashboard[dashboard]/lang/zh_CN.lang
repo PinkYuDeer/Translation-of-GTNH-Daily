@@ -26,3 +26,4 @@ dashboard.info_text.preset.dimension=The dimension you are in
 dashboard.info_text.preset.day_time=The day and time of day
 dashboard.info_text.preset.fps=Frames per second
 dashboard.info_text.preset.player=Your player name
+dashboard.info_text.icon.effect:speed=Any effect's icon, by its name or id, like {icon:effect:1}.\nFind ids with {potion_ids}
