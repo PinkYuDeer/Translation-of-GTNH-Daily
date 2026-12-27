@@ -70,3 +70,5 @@ gtpp.tooltip.tool.optimal_steam_flow=最佳蒸汽流量：§d%f§7 L/s
 gtpp.tiered_tank.infodata.amount=%s L
 gtpp.tiered_tank.infodata.capacity=%s L
 gtpp.infodata.solar_heater.testificate=村民
+item.itemCircuitLFTR.name=§a§a控制电路
+gtplusplus.item.itemCircuitLFTR.tooltip.0=能保持多方块机器的稳定
