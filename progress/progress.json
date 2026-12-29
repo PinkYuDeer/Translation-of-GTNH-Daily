@@ -1,11 +1,8 @@
 {
-  "updatedAt": "2026-12-27T21:28:22.818Z",
+  "updatedAt": "2026-12-29T01:02:27.211Z",
   "projectId": 20315,
   "projectUrl": "https://paratranz.cn/projects/20315",
   "history": [
-    {
-      "date": "2026-09-30"
-    },
     {
       "date": "2026-10-01"
     },
@@ -1131,6 +1128,19 @@
         "translated": 85195,
         "total": 88102,
         "percent": 96.7
+      },
+      "settled": {
+        "translated": 85195,
+        "total": 88102,
+        "percent": 96.7
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "updated": {
+        "translated": 85194,
+        "total": 88109,
+        "percent": 96.69
       }
     }
   ]
